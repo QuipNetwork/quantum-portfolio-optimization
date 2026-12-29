@@ -16,7 +16,7 @@ on a Linux machine with an NVIDIA GPU.
 ## 1. Clone and check out the branch
 
 ```bash
-git clone git@gitlab.com:quip.network/quantum-portfolio-optimization.git
+git clone git@github.com:QuipNetwork/quantum-portfolio-optimization.git
 cd quantum-portfolio-optimization
 git switch feat/add-qhd-cuopt-phisolve-solvers
 ```
